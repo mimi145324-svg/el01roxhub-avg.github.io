@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificación de KEY</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        input {
+            padding: 10px;
+            width: 250px;
+            border: 1px solid white;
+            border-radius: 5px;
+            background: #111;
+            color: white;
+            outline: none;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 10px;
+            background: white;
+            color: black;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #mensaje {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Ingresa tu KEY</h2>
+        <input type="text" id="keyInput" placeholder="Escribe la KEY">
+        <br>
+        <button onclick="verificarKey()">Entrar</button>
+        <p id="mensaje"></p>
+    </div>
+
+    <script>
+        function verificarKey() {
+            const keyCorrecta = "EL01-4E8ID1H7A1WY81";
+            const keyIngresada = document.getElementById("keyInput").value;
+
+            if (keyIngresada === keyCorrecta) {
+                document.getElementById("mensaje").innerText = "Acceso concedido";
+            } else {
+                document.getElementById("mensaje").innerText = "KEY incorrecta";
+            }
+        }
+    </script>
+</body>
+</html>
